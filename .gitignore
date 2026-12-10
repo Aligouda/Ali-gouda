@@ -12,3 +12,6 @@ reels/*/gm_noaudio.mp4
 reels/reference/ref_full.wav
 reels/*/gl_preview.mp4
 reels/*/gl_noaudio.mp4
+reels/*/preview/
+reels/*/brokers_noaudio.mp4
+reels/*/reelproj/node_modules
