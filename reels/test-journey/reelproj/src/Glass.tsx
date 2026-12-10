@@ -22,15 +22,15 @@ const blurOut = (g: number, at: number, d = 0.3) => {
 
 // palette
 export const C = {
-  bg: '#F7F3FA', ink: '#1F1029', inkSoft: 'rgba(31,16,41,.5)',
+  bg: '#F7F3FA', ink: '#1F1029', inkSoft: '#8B8292',
   mauve: '#7B1FA2', orchid: '#B57BD6', blush: '#E7B8EC', lime: '#D4FF00',
   night: '#120A18', cream: '#F4EFE6',
 };
-const GRAD = `linear-gradient(135deg, ${C.mauve} 0%, ${C.orchid} 55%, ${C.blush} 100%)`;
+export const GRAD = `linear-gradient(135deg, ${C.mauve} 0%, ${C.orchid} 55%, ${C.blush} 100%)`;
 const KOM = 'KOM', QAT = 'QAT';
 
 // ---------- pieces ----------
-const Orbs: React.FC<{g: number}> = ({g}) => {
+export const Orbs: React.FC<{g: number}> = ({g}) => {
   const t = g / FPS;
   const orb = (x: number, y: number, r: number, col: string, ph: number) => (
     <div style={{position: 'absolute', left: x + Math.sin(t * 0.6 + ph) * 60 - r, top: y + Math.cos(t * 0.5 + ph) * 50 - r,
@@ -51,7 +51,7 @@ const Orbs: React.FC<{g: number}> = ({g}) => {
 };
 
 // Basir glyph (own mark, not a logo): a gradient house with a lime window
-const Glyph: React.FC<{size: number; glow?: number}> = ({size, glow = 0}) => (
+export const Glyph: React.FC<{size: number; glow?: number}> = ({size, glow = 0}) => (
   <svg width={size} height={size} viewBox="0 0 100 100" style={{overflow: 'visible', filter: glow ? `drop-shadow(0 0 ${glow}px rgba(181,123,214,.9))` : undefined}}>
     <defs>
       <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1">
@@ -63,7 +63,7 @@ const Glyph: React.FC<{size: number; glow?: number}> = ({size, glow = 0}) => (
   </svg>
 );
 
-const Card: React.FC<{style?: React.CSSProperties; children?: React.ReactNode; active?: number}> = ({style, children, active = 0}) => (
+export const Card: React.FC<{style?: React.CSSProperties; children?: React.ReactNode; active?: number}> = ({style, children, active = 0}) => (
   <div style={{position: 'absolute', background: 'rgba(255,255,255,.92)', borderRadius: 48,
     boxShadow: `0 30px 80px rgba(73,30,98,.14), 0 0 0 ${2 + active * 2}px rgba(181,123,214,${0.15 + active * 0.85}), 0 0 ${active * 90}px rgba(212,255,0,${active * 0.9}), inset 0 0 0 ${active * 3}px rgba(212,255,0,${active * 0.9})`,
     ...style}}>
@@ -71,19 +71,19 @@ const Card: React.FC<{style?: React.CSSProperties; children?: React.ReactNode; a
   </div>
 );
 
-const SendBtn: React.FC<{size: number; press?: number}> = ({size, press = 1}) => (
+export const SendBtn: React.FC<{size: number; press?: number}> = ({size, press = 1}) => (
   <div style={{width: size, height: size, borderRadius: '50%', background: C.lime, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${press})`}}>
     <svg width={size * 0.5} height={size * 0.5} viewBox="0 0 24 24"><path d="M12 19 V5 M5 12 L12 5 L19 12" fill="none" stroke={C.ink} strokeWidth={2.8} strokeLinecap="round" strokeLinejoin="round" /></svg>
   </div>
 );
 
-const IconCalendar = () => (
+export const IconCalendar = () => (
   <svg width={150} height={150} viewBox="0 0 48 48" fill="none" stroke="url(#ig)" strokeWidth={3} strokeLinecap="round" strokeLinejoin="round">
     <defs><linearGradient id="ig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor={C.mauve} /><stop offset="1" stopColor={C.orchid} /></linearGradient></defs>
     <rect x={7} y={10} width={34} height={31} rx={7} /><path d="M7 19 H41 M16 6 V13 M32 6 V13" /><path d="M17 29 L22 34 L31 25" stroke={C.mauve} />
   </svg>
 );
-const IconDeveloper = () => (
+export const IconDeveloper = () => (
   <svg width={150} height={150} viewBox="0 0 48 48" fill="none" stroke="url(#ig2)" strokeWidth={3} strokeLinecap="round" strokeLinejoin="round">
     <defs><linearGradient id="ig2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor={C.mauve} /><stop offset="1" stopColor={C.orchid} /></linearGradient></defs>
     <path d="M10 42 V8 M10 8 H40 M34 8 V16" /><rect x={29} y={16} width={10} height={6} rx={1.5} /><path d="M18 42 V24 H30 V42 M22 29 H26 M22 35 H26 M6 42 H42" />

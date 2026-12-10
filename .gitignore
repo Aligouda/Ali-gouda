@@ -7,3 +7,6 @@ reels/*/audio/vo.wav
 reels/*/glass_preview.mp4
 reels/*/glass_noaudio.mp4
 reels/reference/ref.wav
+reels/*/gm_preview.mp4
+reels/*/gm_noaudio.mp4
+reels/reference/ref_full.wav
