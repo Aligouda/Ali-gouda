@@ -4,6 +4,7 @@ import {
   interpolate, staticFile, useCurrentFrame,
 } from 'remotion';
 import data from './words.json';
+import {Glass, DUR_GLASS} from './Glass';
 
 // ---------- timing helpers (from the skill) ----------
 const FPS = 30;
@@ -408,5 +409,8 @@ const Reel: React.FC = () => {
 };
 
 export const Root: React.FC = () => (
-  <Composition id="Reel" component={Reel} durationInFrames={s(DUR)} fps={FPS} width={1080} height={1920} />
+  <>
+    <Composition id="Reel" component={Reel} durationInFrames={s(DUR)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Glass" component={Glass} durationInFrames={s(DUR_GLASS)} fps={FPS} width={1080} height={1920} />
+  </>
 );
