@@ -1,0 +1,6 @@
+node_modules/
+.remotion/
+reels/*/preview.mp4
+reels/*/video_noaudio.mp4
+reels/*/audio/v16.wav
+reels/*/audio/vo.wav
