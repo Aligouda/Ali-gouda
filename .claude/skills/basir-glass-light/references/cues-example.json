@@ -1,0 +1,25 @@
+{
+  "_note": "Slices of the Gemini reference (reels/reference/ref.mp4) mapped onto GlassLight.tsx. Times in seconds.",
+  "slices": {
+    "riserA": [0.075, 0.92], "chimeA": [0.92, 1.68], "glideA": [1.68, 2.045], "sparkB": [2.13, 2.42],
+    "send": [3.45, 3.72], "stream": [3.72, 4.684], "trans": [4.884, 5.647],
+    "click1": [6.206, 6.39], "click2": [6.829, 7.014], "click3": [7.368, 7.56],
+    "boom": [7.58, 8.30], "think": [8.30, 8.98], "ready": [8.98, 9.32], "riserH": [9.32, 10.14], "chimeH": [10.14, 11.379]
+  },
+  "ticks": [2.606, 2.652, 2.716, 2.825, 2.909, 2.975, 3.075, 3.125, 3.189, 3.237, 3.278, 3.35],
+  "cues": [
+    ["riserA", 0.5, 1, "end"], ["chimeA", 0.5, 1, "start"], ["sparkB", 1.0, 1, "start"],
+    ["tick0", 1.5, 1, "start"], ["tick1", 1.625, 1, "start"], ["tick2", 1.75, 1, "start"], ["tick3", 1.875, 1, "start"],
+    ["tick4", 2.0, 1, "start"], ["tick5", 2.125, 1, "start"], ["tick6", 2.25, 1, "start"], ["tick7", 2.375, 1, "start"],
+    ["tick8", 2.5, 1, "start"], ["tick9", 2.625, 1, "start"], ["tick10", 2.75, 1, "start"], ["tick11", 2.875, 1, "start"],
+    ["tick0", 3.0, 1, "start"], ["tick1", 3.125, 1, "start"],
+    ["click3", 2.0, 0.6, "start"], ["send", 3.5, 1, "start"], ["glideA", 3.58, 0.8, "start"], ["boom", 3.98, 1, "start"],
+    ["think", 4.55, 1, "start"], ["ready", 5.0, 1, "start"], ["riserH", 5.9, 1, "end"], ["chimeH", 5.9, 1, "start"],
+    ["stream", 6.6, 1, "start"], ["tick0", 7.0, 1, "start"], ["tick5", 7.125, 1, "start"], ["tick10", 7.25, 1, "start"],
+    ["glideA", 7.95, 1, "start"], ["sparkB", 8.5, 0.6, "start"], ["trans", 9.42, 1, "start"],
+    ["click1", 10.0, 1, "start"], ["tick2", 10.5, 1, "start"], ["tick3", 11.0, 1, "start"], ["click2", 11.5, 1, "start"],
+    ["tick7", 12.0, 1, "start"], ["tick9", 12.125, 1, "start"], ["sparkB", 12.5, 1, "start"], ["send", 13.5, 1, "start"],
+    ["riserA", 14.0, 1, "end"], ["chimeA", 14.0, 1, "start"], ["sparkB", 16.0, 1, "start"], ["ready", 16.5, 0.7, "start"],
+    ["glideA", 17.5, 0.6, "start"]
+  ]
+}
