@@ -41,7 +41,7 @@ export const fit = (text: string, w: number, h: number, max: number) => {
   // a Latin run never breaks, so it counts as one word
   const longest = Math.max(...glue(plain).split(' ').map((x) => x.length));
   const phrase = Math.max(0, ...text.split('*').filter((x, i) => i % 2 === 1 && x.length <= KEEP).map((x) => x.length + 1));
-  return Math.min(max, Math.sqrt((w * h * 0.7) / (plain.length * 0.64)), w / (longest * 0.56), phrase ? w / (phrase * 0.5) : max);
+  return Math.min(max, Math.sqrt((w * h * 0.7) / (plain.length * 0.74)), w / (longest * 0.56), phrase ? w / (phrase * 0.5) : max);
 };
 
 // Headline: words arrive one by one, then the highlighter sweeps over *marked* phrases from the right.
@@ -51,7 +51,7 @@ export const Headline: React.FC<{
   let n = 0;
   const groups = text.split('*').map((s, i) => ({marked: i % 2 === 1, s}));
   return (
-    <div dir="rtl" style={{fontFamily: KOM, fontWeight: 900, fontSize: size, lineHeight: 1.58, color, textAlign: align, textWrap: 'balance'}}>
+    <div dir="rtl" style={{fontFamily: KOM, fontWeight: 900, fontSize: size, lineHeight: 1.7, color, textAlign: align, textWrap: 'balance'}}>
       {groups.map((g, i) => {
         const parts = glue(g.s).split(/( )/).filter(Boolean);
         const first = n;
@@ -70,7 +70,7 @@ export const Headline: React.FC<{
           <span key={i} style={{color: sweep > 0.35 ? markInk : color, padding: '0 0.14em', whiteSpace: g.s.length <= KEEP ? 'nowrap' : undefined,
             WebkitBoxDecorationBreak: 'clone', boxDecorationBreak: 'clone',
             backgroundImage: `linear-gradient(${mark}, ${mark})`, backgroundRepeat: 'no-repeat',
-            backgroundPosition: '100% 55%', backgroundSize: `${sweep * 100}% 82%`}}>
+            backgroundPosition: '100% 100%', backgroundSize: `${sweep * 100}% 92%`}}>
             {words}
           </span>
         );
