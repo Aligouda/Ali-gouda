@@ -81,7 +81,7 @@ ffmpeg -i video_noaudio.mp4 -i sfx.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a
 Keep the reference's levels (no compression, no EQ). Leave real silence where nothing happens, as the reference does. **Copyright:** these sounds belong to the reference's owner. They're fine for tests and client pitches. For a published ad, tell Ali and swap in licensed sounds from his library (Envato or Artlist), keeping the same cue map.
 
 ## 7. Build workflow
-1. Project: a Remotion project with `remotion`, `@remotion/cli`, `react`, `react-dom`. Copy `references/template/*`. In the Ali-gouda cloud environment, Remotion and its browser are preinstalled in `/opt/remotion-base`, and `remotion.config.ts` points there. Prefix network commands with `NODE_USE_ENV_PROXY=1`.
+1. Project: a Remotion project with `remotion`, `@remotion/cli`, `react`, `react-dom`. Copy `references/template/*`. Run `npm install` in the project first if `node_modules` is missing. `remotion.config.ts` uses the browser in `/opt/remotion-base` if it exists, then the cloud container's `/opt/pw-browsers`, and otherwise lets Remotion download one. Prefix network commands with `NODE_USE_ENV_PROXY=1`.
 2. Fill `TXT` with Ali's lines on the grid, adapt the scenes (keep the chain from §4), and fill `EVENTS`.
 3. Run `check_rhythm.py` until it passes.
 4. Preview: `npx remotion render src/index.ts GlassLight preview.mp4 --scale=0.5 --muted --concurrency=2`. Tile about 20 frames into a contact sheet and check it: overflow, seams in faded words, overlapping scenes during morphs, grey mid-fades (use a white flash instead), anything too faint on the light background.
